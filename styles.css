@@ -1,0 +1,87 @@
+body {
+    font-family: "Noto Sans TC", sans-serif;
+    font-weight: 400;
+    color: #3B3B3B;
+}
+
+nav a {
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+}
+
+nav a.active {
+    font-weight: 600;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 48px;
+}
+
+h2 {
+    font-size: 32px;
+    line-height: 38.4px;
+    letter-spacing: 0.12em;
+}
+
+h3 {
+    font-size: 28px;
+    line-height: 33.6px;
+}
+
+p {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.hero .description {
+    font-size: 16px;
+    line-height: 24px;
+    color: #C1C1C1;
+}
+
+.service a.btn {
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.service .card-title {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 42px;
+    color: #FFFFFF;
+}
+
+.article .title {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.article .tag {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.footer .description {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.footer .mail {
+    font-size: 20px;
+    line-height: 24px;
+    color: #919191;
+}
+
+.footer .social-text {
+    font-size: 20px;
+    line-height: 30px;
+}
