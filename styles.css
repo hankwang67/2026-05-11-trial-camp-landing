@@ -20,8 +20,9 @@ header {
     display: flex;
     border-bottom: 1px solid #F1F1F1;
     align-items: center;
-    padding: 20px 150px;
-    max-width: 1296px;
+    padding: 32px 16%;
+    max-width: 1920px;
+    margin: 0 auto;
 }
 
 header .menu {
@@ -77,12 +78,29 @@ h3 {
 }
 
 /* ========== Hero ========== */
+.hero {
+    display: flex;
+    align-items: center;
+    max-width: 1920px;
+    padding-left: 16%;
+    gap: 24px;
+}
+
+.hero .text {
+    flex: 1;
+}
+
+.hero .image {
+    flex: 1;
+    object-fit: cover;
+}
+
 p {
     font-size: 20px;
     line-height: 30px;
 }
 
-.hero .description {
+.hero .txt .description {
     font-size: 16px;
     line-height: 24px;
     color: #C1C1C1;
