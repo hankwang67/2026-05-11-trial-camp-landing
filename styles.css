@@ -1,4 +1,10 @@
 /* ========== Base ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     font-family: "Noto Sans TC", sans-serif;
     font-weight: 400;
@@ -14,13 +20,19 @@ header {
     display: flex;
     border-bottom: 1px solid #F1F1F1;
     align-items: center;
-    justify-content: space-between;
+    padding: 20px 150px;
+    max-width: 1296px;
+}
+
+header .menu {
+    flex: 1;
+    display: flex;
+    justify-content: center;
 }
 
 header .logo {
-    height: 40px;
-    width: 90px;
-    background: url("assets/icon/logo.svg")no-repeat center / contain;
+    height: 25.26px;
+    width: 76px;
 }
 
 header .menu a {
@@ -41,8 +53,6 @@ header .menu ul {
     display: flex;
     gap: 40px;
 }
-
-
 
 h1,
 h2,
