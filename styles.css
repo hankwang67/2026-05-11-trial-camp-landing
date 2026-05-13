@@ -126,26 +126,40 @@ header .menu ul {
     text-align: center;
     background-color: #FFFFFF;
 }
+/* Decorative dots at the outer end of each line */
+.section-title .line-left::before,
+.section-title .line-right::after{
+     content: "";
+    position: absolute;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #C1C1C1;
+    transform: translateY(-50%);
+}
+.section-title .line-left::before { left: -3px; }
+.section-title .line-right::after { right: -3px; }
 
+.section-title .line {
+    position: relative;
+    width: 80px;
+    height: 1px;
+    background-color: #C1C1C1;
+}
+/* ========== Section Title (Shared) ========== */
+/* Used in: Works, Services, Articles */
 .section-title {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 16px;
     color: #3B3B3B;
+    gap: 16px;
 }
 
-.section-title::before,
-.section-title::after {
-    content: "";
-    width: 80px;
-    height: 1px;
-    background-color: #C1C1C1;
 
-}
 
 /* ========== Works ========== */
-.works {}
 
 /* ========== Work-interstellar ========== */
 
@@ -229,7 +243,7 @@ header .menu ul {
 
 /* ========== Work-finance ========== */
 .work-finance {
-    position: relative; 
+    position: relative;
     min-height: 800px;
     background-size: cover;
     background-image: url("assets/background/work-finance.png");
@@ -237,20 +251,23 @@ header .menu ul {
     padding-left: 16%;
     display: flex;
 }
+
 .work-finance::before {
     content: "";
     position: absolute;
     top: 0;
     left: 0;
-    width: 50%;                  
+    width: 50%;
     height: 100%;
-    background-color: rgba(10, 16, 19, 0.5);   
-    z-index: 1;                  
+    background-color: rgba(10, 16, 19, 0.5);
+    z-index: 1;
 }
-.work-finance > * {
+
+.work-finance>* {
     position: relative;
-    z-index: 2;                  
+    z-index: 2;
 }
+
 .work-finance .txt {
     color: #f1f1f1;
     background-color: rgba(255, 255, 255, 0.1);
@@ -309,6 +326,7 @@ header .menu ul {
     font-size: 16px;
     line-height: 24px;
 }
+
 /* ========== Work-beauty ========== */
 
 .work-beauty {
@@ -317,12 +335,13 @@ header .menu ul {
     background-image: url("assets/background/work-beauty.png");
     display: flex;
     padding-left: 16%;
-    gap:3%;
+    gap: 3%;
 }
-.work-beauty-homepage{
-    width: 55%;          
+
+.work-beauty-homepage {
+    width: 55%;
     flex-shrink: 0;
-    align-self: center;  
+    align-self: center;
 }
 
 .work-beauty .txt {
@@ -383,6 +402,7 @@ header .menu ul {
     font-size: 16px;
     line-height: 24px;
 }
+
 /* ========== Services ========== */
 .services {
     padding: 120px 16%;
@@ -390,7 +410,7 @@ header .menu ul {
     background-size: cover;
     background-color: #FAFAFA;
 }
-
+/* ========== section title(re ========== */
 .service a.btn {
     font-weight: 600;
     color: #FFFFFF;
