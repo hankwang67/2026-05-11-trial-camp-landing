@@ -9,7 +9,37 @@ body {
     font-family: "Noto Sans TC", sans-serif;
     font-weight: 400;
     color: #3B3B3B;
+    background-size: 0 100%;
 }
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 48px;
+}
+
+h2 {
+    font-size: 32px;
+    line-height: 38.4px;
+    letter-spacing: 0.12em;
+}
+
+h3 {
+    font-size: 28px;
+    line-height: 33.6px;
+}
+
+p {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.btn {}
 
 /* ========== Header ========== */
 .header-and-hero {
@@ -21,7 +51,7 @@ header {
     border-bottom: 1px solid #F1F1F1;
     align-items: center;
     padding: 32px 16%;
-    max-width: 1920px;
+
     margin: 0 auto;
 }
 
@@ -55,49 +85,32 @@ header .menu ul {
     gap: 40px;
 }
 
-h1,
-h2,
-h3 {
-    font-weight: 600;
-}
-
-h1 {
-    font-size: 40px;
-    line-height: 48px;
-}
-
-h2 {
-    font-size: 32px;
-    line-height: 38.4px;
-    letter-spacing: 0.12em;
-}
-
-h3 {
-    font-size: 28px;
-    line-height: 33.6px;
-}
-
 /* ========== Hero ========== */
+
 .hero {
     display: flex;
     align-items: center;
-    max-width: 1920px;
+    max-height: 792px;
     padding-left: 16%;
     gap: 24px;
 }
 
-.hero .text {
+.hero .txt {
     flex: 1;
+    flex-wrap: wrap
+}
+
+.hero .txt h1 {
+    margin-bottom: 24px;
+}
+
+.hero .txt p {
+    line-height: 36px;
+    margin-bottom: 16px;
 }
 
 .hero .image {
-    flex: 1;
-    object-fit: cover;
-}
-
-p {
-    font-size: 20px;
-    line-height: 30px;
+    width: 60%;
 }
 
 .hero .txt .description {
@@ -105,8 +118,100 @@ p {
     line-height: 24px;
     color: #C1C1C1;
 }
-
+/* ========== section title ========== */
+.section-title-wrap {
+    height: 269px;
+    padding: 120px 0 100px;  
+    text-align: center;
+    background-color: #FFFFFF;
+}
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    color: #3B3B3B;
+}
+.section-title::before,
+.section-title::after {
+    content: "";               
+    width: 80px;              
+    height: 1px;              
+    background-color: #C1C1C1;
+    
+}
 /* ========== Works ========== */
+/* ========== Works-interstellar ========== */
+.works-interstellar .txt h3{
+    font-weight: 700;
+    margin-bottom:10px;
+}
+.works-interstellar .txt hr{
+    margin-top:40px;
+    justify-self: center;
+    margin-bottom:40px;
+    align-self: stretch; 
+    width: auto;
+}
+.works-interstellar .txt .p{
+    font-size: 16px;
+    line-height: 24px;
+}
+.works-interstellar {
+    display: flex;
+    min-height: 800px;
+    background-image: url("assets/background/work-interstellar.png");
+    background-size: cover;
+    padding-left:16%;
+    gap: 3%;
+    align-self: flex-end;
+    background-color: #000;
+    overflow: hidden;
+}
+
+.works-interstellar .homepage {
+    width: 55%;
+    flex-shrink: 0;
+    display: block;
+    align-self: flex-end;
+}
+
+.works-interstellar .txt {
+    color: #f1f1f1;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 80px 3% 56px;
+    border-radius: 24px;
+    backdrop-filter: blur(8px);
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    max-width: 526px;
+    min-width: 400px;
+}
+.works-interstellar ul {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.works-interstellar ul li {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 100px;
+    padding: 4px 12px;
+    background-color: rgba(255, 255, 255, 1);
+    color: #3B3B3B;
+}
+.works-interstellar .btn{
+    border-radius: 8px;
+     padding: 16px 32px;
+    text-decoration: none; 
+    color: #FFFFFF;
+    background-color: #000000;
+    align-self: center;
+
+}
 /* ========== Services ========== */
 .service a.btn {
     font-weight: 600;
