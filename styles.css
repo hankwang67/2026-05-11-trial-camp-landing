@@ -117,8 +117,14 @@ header .menu ul {
     font-size: 16px;
     line-height: 24px;
     color: #C1C1C1;
+    
 }
-
+.hero .icon{
+     
+     gap: 24px;
+    margin-top: 60px;
+    display: flex;
+}
 /* ========== section title ========== */
 .section-title-wrap {
     height: 269px;
