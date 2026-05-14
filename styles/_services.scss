@@ -1,0 +1,50 @@
+// ========== Services ==========
+.services {
+  display: flex;
+  padding: 120px 16%;
+  background-color: #FAFAFA;
+  flex-direction: column;
+  align-items: center;
+
+  .section-title {
+    padding-bottom: 80px;
+  }
+}
+
+.box-box {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 80px;
+}
+
+.box {
+  flex-shrink: 0;
+  color: #f1f1f1;
+  background-color: #1E1E1E;
+  border-radius: 16px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  width: 306px;
+  height: 306px;
+  gap: 24px;
+
+  img {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.card-title {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 42px;
+  color: #FFFFFF;
+}
+
+.contact-cta {
+  margin-bottom: 80px;
+}

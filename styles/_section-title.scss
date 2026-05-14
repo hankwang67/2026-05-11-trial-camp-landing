@@ -1,0 +1,42 @@
+// ========== Section Title ==========
+.section-title-wrap {
+  height: 269px;
+  padding: 120px 0 100px;
+  text-align: center;
+  background-color: #FFFFFF;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3B3B3B;
+  gap: 16px;
+
+  .line {
+    position: relative;
+    width: 80px;
+    height: 1px;
+    background-color: #C1C1C1;
+  }
+
+  .line-left::before,
+  .line-right::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #C1C1C1;
+    transform: translateY(-50%);
+  }
+
+  .line-left::before {
+    left: -3px;
+  }
+
+  .line-right::after {
+    right: -3px;
+  }
+}

@@ -1,0 +1,66 @@
+// ========== Articles ==========
+.articles {
+  display: flex;
+  padding: 120px 16%;
+  flex-direction: column;
+  align-items: center;
+
+  .section-title {
+    margin-bottom: 80px;
+  }
+  .btn{
+    display: none;
+  }
+}
+
+.article-box {
+  display: flex;
+  width: 100%;
+  gap: 24px;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+}
+
+.article-card {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    font-size: 14px;
+    color: #5b5b5b;
+  }
+
+  .badge {
+    background-color: #F0F0F0;
+    padding: 4px 12px;
+    border-radius: 16px;
+    color: #3B3B3B;
+  }
+}
+
+.article-txt {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  margin-top: 16px;
+  color: #1E1E1E;
+}
+
+.dot {
+  width: 9%;
+  height: auto;
+  display: block;
+  margin: 40px auto 0;
+}

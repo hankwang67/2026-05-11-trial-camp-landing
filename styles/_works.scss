@@ -1,0 +1,73 @@
+// ========== Works ==========
+
+
+// -- Interstellar --
+.work-interstellar {
+  display: flex;
+  min-height: 800px;
+  background-image: url("assets/background/work-interstellar.png");
+  background-size: cover;
+  padding-left: 16%;
+  gap: 3%;
+  align-self: flex-end;
+  background-color: #000;
+  overflow: hidden;
+
+  .homepage {
+    width: 55%;
+    flex-shrink: 0;
+    display: block;
+    align-self: flex-end;
+  }
+}
+
+// -- Finance --
+.work-finance {
+  position: relative;
+  min-height: 800px;
+  background-size: cover;
+  background-image: url("assets/background/work-finance.png");
+  overflow: hidden;
+  padding-left: 16%;
+  display: flex;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background-color: rgba(10, 16, 19, 0.5);
+    z-index: 1;
+  }
+
+  & > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  .feature-card {
+    max-width: 460px;
+    min-width: 400px;
+  }
+  .image-mobile{
+    display: none;
+  }
+}
+
+// -- Beauty --
+.work-beauty {
+  min-height: 800px;
+  background-size: cover;
+  background-image: url("assets/background/work-beauty.png");
+  display: flex;
+  padding-left: 16%;
+  gap: 3%;
+}
+
+.work-beauty-homepage {
+  width: 55%;
+  flex-shrink: 0;
+  align-self: center;
+}
