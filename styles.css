@@ -39,7 +39,11 @@ p {
     line-height: 30px;
 }
 
-.btn {}
+.btn {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+}
 
 /* ========== Header ========== */
 .header-and-hero {
@@ -117,6 +121,14 @@ header .menu ul {
     font-size: 16px;
     line-height: 24px;
     color: #C1C1C1;
+
+}
+
+.hero .icon {
+
+    gap: 24px;
+    margin-top: 60px;
+    display: flex;
 }
 
 /* ========== section title ========== */
@@ -126,10 +138,11 @@ header .menu ul {
     text-align: center;
     background-color: #FFFFFF;
 }
+
 /* Decorative dots at the outer end of each line */
 .section-title .line-left::before,
-.section-title .line-right::after{
-     content: "";
+.section-title .line-right::after {
+    content: "";
     position: absolute;
     top: 50%;
     width: 6px;
@@ -138,8 +151,14 @@ header .menu ul {
     background-color: #C1C1C1;
     transform: translateY(-50%);
 }
-.section-title .line-left::before { left: -3px; }
-.section-title .line-right::after { right: -3px; }
+
+.section-title .line-left::before {
+    left: -3px;
+}
+
+.section-title .line-right::after {
+    right: -3px;
+}
 
 .section-title .line {
     position: relative;
@@ -147,7 +166,8 @@ header .menu ul {
     height: 1px;
     background-color: #C1C1C1;
 }
-/* ========== Section Title (Shared) ========== */
+
+/* ========== section title (shared) ========== */
 /* Used in: Works, Services, Articles */
 .section-title {
     display: flex;
@@ -160,7 +180,6 @@ header .menu ul {
 
 
 /* ========== Works ========== */
-
 /* ========== Work-interstellar ========== */
 
 .work-interstellar {
@@ -182,7 +201,9 @@ header .menu ul {
     align-self: flex-end;
 }
 
-.work-interstellar .txt {
+/* ========== feature card (shared) ========== */
+/* Used in: work-finance and work-beauty */
+.feature-card {
     color: #f1f1f1;
     background-color: rgba(255, 255, 255, 0.1);
     padding: 80px 3% 56px;
@@ -195,7 +216,7 @@ header .menu ul {
     min-width: 400px;
 }
 
-.work-interstellar ul {
+.feature-card ul {
     list-style: none;
     padding: 0;
     margin: 24px 0 0 0;
@@ -204,7 +225,7 @@ header .menu ul {
     gap: 8px;
 }
 
-.work-interstellar ul li {
+.feature-card ul li {
     border: 1px solid rgba(255, 255, 255, 0.5);
     border-radius: 100px;
     padding: 4px 12px;
@@ -212,7 +233,7 @@ header .menu ul {
     color: #3B3B3B;
 }
 
-.work-interstellar .btn {
+.btn {
     border-radius: 8px;
     padding: 16px 32px;
     text-decoration: none;
@@ -223,20 +244,21 @@ header .menu ul {
 
 }
 
-.work-interstellar .txt h3 {
+.feature-card h3 {
     font-weight: 700;
     margin-bottom: 10px;
 }
 
-.work-interstellar .txt hr {
+.feature-card hr {
     margin-top: 40px;
     justify-self: center;
     margin-bottom: 40px;
     align-self: stretch;
     width: auto;
+    color: #F1F1F1;
 }
 
-.work-interstellar .txt .p {
+.feature-card .p {
     font-size: 16px;
     line-height: 24px;
 }
@@ -268,64 +290,11 @@ header .menu ul {
     z-index: 2;
 }
 
-.work-finance .txt {
-    color: #f1f1f1;
-    background-color: rgba(255, 255, 255, 0.1);
-    padding: 80px 3% 56px;
-    border-radius: 24px;
-    backdrop-filter: blur(8px);
-    align-self: center;
-    display: flex;
-    flex-direction: column;
+.work-finance .feature-card {
     max-width: 460px;
     min-width: 400px;
 }
 
-.work-finance ul {
-    list-style: none;
-    padding: 0;
-    margin: 24px 0 0 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.work-finance ul li {
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    border-radius: 100px;
-    padding: 4px 12px;
-    background-color: rgba(255, 255, 255, 1);
-    color: #3B3B3B;
-}
-
-.work-finance .btn {
-    border-radius: 8px;
-    padding: 16px 32px;
-    text-decoration: none;
-    color: #FFFFFF;
-    background-color: #000000;
-    align-self: center;
-    display: flex;
-
-}
-
-.work-finance .txt h3 {
-    font-weight: 700;
-    margin-bottom: 10px;
-}
-
-.work-finance .txt hr {
-    margin-top: 40px;
-    justify-self: center;
-    margin-bottom: 40px;
-    align-self: stretch;
-    width: auto;
-}
-
-.work-finance .txt .p {
-    font-size: 16px;
-    line-height: 24px;
-}
 
 /* ========== Work-beauty ========== */
 
@@ -344,79 +313,61 @@ header .menu ul {
     align-self: center;
 }
 
-.work-beauty .txt {
-    color: #f1f1f1;
-    background-color: rgba(255, 255, 255, 0.1);
-    padding: 80px 3% 56px;
-    border-radius: 24px;
-    backdrop-filter: blur(8px);
-    align-self: center;
-    display: flex;
-    flex-direction: column;
-    max-width: 526px;
-    min-width: 400px;
-}
 
-.work-beauty ul {
-    list-style: none;
-    padding: 0;
-    margin: 24px 0 0 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.work-beauty ul li {
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    border-radius: 100px;
-    padding: 4px 12px;
-    background-color: rgba(255, 255, 255, 1);
-    color: #3B3B3B;
-}
-
-.work-beauty .btn {
-    border-radius: 8px;
-    padding: 16px 32px;
-    text-decoration: none;
-    color: #FFFFFF;
-    background-color: #000000;
-    align-self: center;
-    display: flex;
-
-}
-
-.work-beauty .txt h3 {
-    font-weight: 700;
-    margin-bottom: 10px;
-}
-
-.work-beauty .txt hr {
-    margin-top: 40px;
-    justify-self: center;
-    margin-bottom: 40px;
-    align-self: stretch;
-    width: auto;
-}
-
-.work-beauty .txt .p {
-    font-size: 16px;
-    line-height: 24px;
-}
 
 /* ========== Services ========== */
-.services {
-    padding: 120px 16%;
-    min-height: 800px;
-    background-size: cover;
-    background-color: #FAFAFA;
+.services .section-title {
+    padding-bottom: 80px;
 }
-/* ========== section title(re ========== */
+
+.services {
+    display: flex;
+    padding: 120px 16%;
+
+    background-color: #FAFAFA;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.box-box {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+.box img {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+}
+
+.box {
+    flex-shrink: 0;
+    color: #f1f1f1;
+    background-color: #1E1E1E;
+    border-radius: 16px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    width: 306px;
+    height: 306px;
+    gap: 24px;
+
+}
+
+.contact-cta {
+    margin-bottom: 80px;
+}
+
 .service a.btn {
     font-weight: 600;
     color: #FFFFFF;
 }
 
-.service .card-title {
+.card-title {
     font-weight: 700;
     font-size: 28px;
     line-height: 42px;
@@ -424,30 +375,100 @@ header .menu ul {
 }
 
 /* ========== Articles ========== */
-.article .title {
+.articles {
+    display: flex;
+    padding: 120px 16%;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.articles .section-title {
+    margin-bottom: 80px;
+}
+
+.article-box {
+    display: flex;
+    width: 100%;
+    gap: 24px;
+}
+
+.article-card {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.article-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.article-txt {
     font-weight: 700;
     font-size: 20px;
     line-height: 24px;
+    margin-top: 16px;
+    color: #1E1E1E;
 }
 
-.article .tag {
-    font-size: 16px;
-    line-height: 24px;
+.article-card .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    font-size: 14px;
+    color: #5b5b5b;
+}
+
+.article-card .badge {
+    background-color: #F0F0F0;
+    padding: 4px 12px;
+    border-radius: 4px;
+    border-radius: 16px;
+    color: #3B3B3B;
+}
+
+.dot {
+    width: 9%;
+    height: auto;
+    display: block;
+    margin: 40px auto 0;
 }
 
 /* ========== Footer ========== */
-.footer .description {
+footer {
+    align-items: flex-start;
+    justify-content: space-between;
+    display: flex;
+    padding: 80px 16%;
+    background-color: #FAFAFA;
+    flex-direction: row;
+    width: 100%;
+    max-width: 1920px;
+    height: auto;
+    margin: 0 auto;
+}
+footer .logo{
+    height: 54px;
+    width: 120px;
+}
+footer .description {
     font-size: 20px;
     line-height: 30px;
 }
-
-.footer .mail {
+footer-links
+footer .mail {
     font-size: 20px;
     line-height: 24px;
     color: #919191;
 }
 
-.footer .social-text {
+footer .social-text {
     font-size: 20px;
     line-height: 30px;
 }
