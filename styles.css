@@ -1,4 +1,3 @@
-/* ========== Base ========== */
 * {
   margin: 0;
   padding: 0;
@@ -12,9 +11,7 @@ body {
   background-size: 0 100%;
 }
 
-h1,
-h2,
-h3 {
+h1, h2, h3 {
   font-weight: 600;
 }
 
@@ -43,9 +40,15 @@ p {
   font-weight: 600;
   font-size: 20px;
   line-height: 30px;
+  border-radius: 8px;
+  padding: 16px 32px;
+  text-decoration: none;
+  color: #FFFFFF;
+  background-color: #000000;
+  align-self: center;
+  display: flex;
 }
 
-/* ========== Header ========== */
 .header-and-hero {
   background-color: #FFFFFF;
 }
@@ -57,29 +60,24 @@ header {
   padding: 32px 16%;
   margin: 0 auto;
 }
-
+header .logo {
+  height: 25.26px;
+  width: 76px;
+}
 header .menu {
   flex: 1;
   display: flex;
   justify-content: center;
 }
-
-header .logo {
-  height: 25.26px;
-  width: 76px;
-}
-
 header .menu a {
   font-size: 16px;
   line-height: 24px;
   color: #000000;
   text-decoration: none;
 }
-
 header .menu a:hover {
   font-weight: 600;
 }
-
 header .menu ul {
   list-style: none;
   padding: 0;
@@ -88,7 +86,6 @@ header .menu ul {
   gap: 40px;
 }
 
-/* ========== Hero ========== */
 .hero {
   display: flex;
   align-items: center;
@@ -96,42 +93,34 @@ header .menu ul {
   padding-left: 16%;
   gap: 24px;
 }
-
 .hero .txt {
   flex: 1;
   flex-wrap: wrap;
 }
-
 .hero .txt h1 {
   margin-bottom: 24px;
 }
-
 .hero .txt p {
-  line-height: 36px;
   margin-bottom: 16px;
 }
-
-.hero .image-desktop {
-  width: 60%;
-}
-
-.image-mobile {
-  display: none;
-}
-
 .hero .txt .description {
   font-size: 16px;
   line-height: 24px;
   color: #C1C1C1;
 }
-
+.hero .image-desktop {
+  width: 60%;
+}
 .hero .icon {
   gap: 24px;
   margin-top: 60px;
   display: flex;
 }
 
-/* ========== section title ========== */
+.image-mobile {
+  display: none;
+}
+
 .section-title-wrap {
   height: 269px;
   padding: 120px 0 100px;
@@ -139,7 +128,19 @@ header .menu ul {
   background-color: #FFFFFF;
 }
 
-/* Decorative dots at the outer end of each line */
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3B3B3B;
+  gap: 16px;
+}
+.section-title .line {
+  position: relative;
+  width: 80px;
+  height: 1px;
+  background-color: #C1C1C1;
+}
 .section-title .line-left::before,
 .section-title .line-right::after {
   content: "";
@@ -151,55 +152,13 @@ header .menu ul {
   background-color: #C1C1C1;
   transform: translateY(-50%);
 }
-
 .section-title .line-left::before {
   left: -3px;
 }
-
 .section-title .line-right::after {
   right: -3px;
 }
 
-.section-title .line {
-  position: relative;
-  width: 80px;
-  height: 1px;
-  background-color: #C1C1C1;
-}
-
-/* ========== section title (shared) ========== */
-/* Used in: Works, Services, Articles */
-.section-title {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #3B3B3B;
-  gap: 16px;
-}
-
-/* ========== Works ========== */
-/* ========== Work-interstellar ========== */
-.work-interstellar {
-  display: flex;
-  min-height: 800px;
-  background-image: url("assets/background/work-interstellar.png");
-  background-size: cover;
-  padding-left: 16%;
-  gap: 3%;
-  align-self: flex-end;
-  background-color: #000;
-  overflow: hidden;
-}
-
-.work-interstellar .homepage {
-  width: 55%;
-  flex-shrink: 0;
-  display: block;
-  align-self: flex-end;
-}
-
-/* ========== feature card (shared) ========== */
-/* Used in: work-finance and work-beauty */
 .feature-card {
   color: #f1f1f1;
   background-color: rgba(255, 255, 255, 0.1);
@@ -212,7 +171,14 @@ header .menu ul {
   max-width: 526px;
   min-width: 400px;
 }
-
+.feature-card h3 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.feature-card .p {
+  font-size: 16px;
+  line-height: 24px;
+}
 .feature-card ul {
   list-style: none;
   padding: 0;
@@ -221,7 +187,6 @@ header .menu ul {
   flex-wrap: wrap;
   gap: 8px;
 }
-
 .feature-card ul li {
   border: 1px solid rgba(255, 255, 255, 0.5);
   border-radius: 100px;
@@ -229,22 +194,6 @@ header .menu ul {
   background-color: rgb(255, 255, 255);
   color: #3B3B3B;
 }
-
-.btn {
-  border-radius: 8px;
-  padding: 16px 32px;
-  text-decoration: none;
-  color: #FFFFFF;
-  background-color: #000000;
-  align-self: center;
-  display: flex;
-}
-
-.feature-card h3 {
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-
 .feature-card hr {
   margin-top: 40px;
   justify-self: center;
@@ -254,12 +203,24 @@ header .menu ul {
   color: #F1F1F1;
 }
 
-.feature-card .p {
-  font-size: 16px;
-  line-height: 24px;
+.work-interstellar {
+  display: flex;
+  min-height: 800px;
+  background-image: url("assets/background/work-interstellar.png");
+  background-size: cover;
+  padding-left: 16%;
+  gap: 3%;
+  align-self: flex-end;
+  background-color: #000;
+  overflow: hidden;
+}
+.work-interstellar .homepage {
+  width: 55%;
+  flex-shrink: 0;
+  display: block;
+  align-self: flex-end;
 }
 
-/* ========== Work-finance ========== */
 .work-finance {
   position: relative;
   min-height: 800px;
@@ -269,7 +230,6 @@ header .menu ul {
   padding-left: 16%;
   display: flex;
 }
-
 .work-finance::before {
   content: "";
   position: absolute;
@@ -280,18 +240,15 @@ header .menu ul {
   background-color: rgba(10, 16, 19, 0.5);
   z-index: 1;
 }
-
 .work-finance > * {
   position: relative;
   z-index: 2;
 }
-
 .work-finance .feature-card {
   max-width: 460px;
   min-width: 400px;
 }
 
-/* ========== Work-beauty ========== */
 .work-beauty {
   min-height: 800px;
   background-size: cover;
@@ -307,11 +264,6 @@ header .menu ul {
   align-self: center;
 }
 
-/* ========== Services ========== */
-.services .section-title {
-  padding-bottom: 80px;
-}
-
 .services {
   display: flex;
   padding: 120px 16%;
@@ -319,18 +271,15 @@ header .menu ul {
   flex-direction: column;
   align-items: center;
 }
+.services .section-title {
+  padding-bottom: 80px;
+}
 
 .box-box {
   display: flex;
   gap: 24px;
   justify-content: center;
   margin-bottom: 80px;
-}
-
-.box img {
-  flex-shrink: 0;
-  width: 80px;
-  height: 80px;
 }
 
 .box {
@@ -346,14 +295,10 @@ header .menu ul {
   height: 306px;
   gap: 24px;
 }
-
-.contact-cta {
-  margin-bottom: 80px;
-}
-
-.service a.btn {
-  font-weight: 600;
-  color: #FFFFFF;
+.box img {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
 }
 
 .card-title {
@@ -363,14 +308,16 @@ header .menu ul {
   color: #FFFFFF;
 }
 
-/* ========== Articles ========== */
+.contact-cta {
+  margin-bottom: 80px;
+}
+
 .articles {
   display: flex;
   padding: 120px 16%;
   flex-direction: column;
   align-items: center;
 }
-
 .articles .section-title {
   margin-bottom: 80px;
 }
@@ -380,14 +327,6 @@ header .menu ul {
   width: 100%;
   gap: 24px;
 }
-
-.article-card {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-}
-
 .article-box img {
   width: 100%;
   height: auto;
@@ -396,14 +335,12 @@ header .menu ul {
   border-radius: 8px;
 }
 
-.article-txt {
-  font-weight: 700;
-  font-size: 20px;
-  line-height: 24px;
-  margin-top: 16px;
-  color: #1E1E1E;
+.article-card {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
-
 .article-card .meta {
   display: flex;
   justify-content: space-between;
@@ -412,13 +349,19 @@ header .menu ul {
   font-size: 14px;
   color: #5b5b5b;
 }
-
 .article-card .badge {
   background-color: #F0F0F0;
   padding: 4px 12px;
-  border-radius: 4px;
   border-radius: 16px;
   color: #3B3B3B;
+}
+
+.article-txt {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  margin-top: 16px;
+  color: #1E1E1E;
 }
 
 .dot {
@@ -435,11 +378,16 @@ footer {
   display: flex;
   padding: 80px 16%;
   background-color: #FAFAFA;
-  flex-direction: row;
   width: 100%;
   max-width: 1920px;
   height: auto;
   margin: 0 auto;
+}
+
+.footer-info {
+  flex-direction: column;
+  display: flex;
+  gap: 24px;
 }
 
 footer .logo {
@@ -448,21 +396,162 @@ footer .logo {
 }
 
 footer .description {
+  font-weight: 400;
   font-size: 20px;
   line-height: 30px;
 }
 
-footer-links footer .mail {
+footer .mail {
   font-size: 20px;
   line-height: 24px;
   color: #919191;
 }
 
-footer .social-text {
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-weight: 400;
   font-size: 20px;
   line-height: 30px;
 }
 
-/* ========== RWD ========== */
+.btn-black img {
+  width: auto;
+  height: auto;
+}
 
-/*# sourceMappingURL=styles.css.map */
+.btn-black {
+  width: 100%;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 8px 138px 8px 24px;
+  text-decoration: none;
+  color: #FFFFFF;
+  background-color: #000000;
+  align-items: center;
+  display: flex;
+  gap: 8px;
+}
+
+.btn-social {
+  width: 100%;
+  border-radius: 8px;
+  padding: 8px 24px;
+  text-decoration: none;
+  color: #3B3B3B;
+  border-color: #C1C1C1;
+  background-color: #FFFFFF;
+  align-items: center;
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 16px 24px;
+  }
+  header .menu {
+    display: none;
+  }
+  .hero {
+    flex-direction: column-reverse;
+    padding: 0;
+    max-height: none;
+    align-items: center;
+  }
+  .hero .image-desktop {
+    display: none;
+  }
+  .hero .image-mobile {
+    display: block;
+    width: 100%;
+  }
+  .hero .txt {
+    padding: 40px 24px;
+    text-align: center;
+    margin-top: -60px;
+    border-radius: 24px 24px 0 0;
+    position: relative;
+    z-index: 1;
+    background-color: #FFFFFF;
+    width: 90%;
+  }
+  .hero .icon {
+    justify-content: center;
+  }
+  .image-mobile {
+    display: block;
+  }
+  .section-title-wrap {
+    padding: 60px 0 40px;
+    height: auto;
+  }
+  .work-interstellar {
+    flex-direction: column;
+    padding: 0;
+    min-height: auto;
+  }
+  .work-interstellar .homepage {
+    width: 100%;
+  }
+  .work-finance {
+    flex-direction: column;
+    padding: 0;
+    min-height: auto;
+  }
+  .work-finance::before {
+    width: 100%;
+    height: 50%;
+  }
+  .work-beauty {
+    flex-direction: column;
+    padding: 0;
+    min-height: auto;
+  }
+  .work-beauty-homepage {
+    width: 100%;
+  }
+  .feature-card {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    border-radius: 0;
+    padding: 40px 24px;
+    text-align: center;
+    align-items: center;
+    backdrop-filter: none;
+    background-color: #1E1E1E;
+  }
+  .services {
+    padding: 60px 24px;
+  }
+  .box-box {
+    flex-direction: column;
+    align-items: center;
+  }
+  .box {
+    width: 100%;
+    max-width: 306px;
+  }
+  .articles {
+    padding: 60px 24px;
+  }
+  .article-box {
+    flex-direction: column;
+  }
+  footer {
+    flex-direction: column;
+    padding: 60px 24px;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-info {
+    margin-bottom: 40px;
+  }
+  .btn-black,
+  .btn-social {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,42 @@
+// ========== Header ==========
+.header-and-hero {
+  background-color: #FFFFFF;
+}
+
+header {
+  display: flex;
+  border-bottom: 1px solid #F1F1F1;
+  align-items: center;
+  padding: 32px 16%;
+  margin: 0 auto;
+
+  .logo {
+    height: 25.26px;
+    width: 76px;
+  }
+
+  .menu {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+
+    a {
+      font-size: 16px;
+      line-height: 24px;
+      color: #000000;
+      text-decoration: none;
+
+      &:hover {
+        font-weight: 600;
+      }
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 40px;
+    }
+  }
+}
