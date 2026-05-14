@@ -5,6 +5,11 @@
   max-height: 792px;
   padding-left: 16%;
   gap: 24px;
+  background-color: #FFFFFF;
+
+  .mobile-br {
+    display: none;
+  }
 
   .txt {
     flex: 1;
